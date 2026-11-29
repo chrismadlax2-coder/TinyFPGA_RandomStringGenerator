@@ -94,5 +94,5 @@ python scripts\verify_uart.py -p COM23
 
 ## 授權
 
-- 本專案 RTL 與腳本為開源範例。
-- `usb/` 目錄下之 USB CDC 軟核改編自 [davidthings/tinyfpga_bx_usbserial](https://github.com/davidthings/tinyfpga_bx_usbserial)（Apache License 2.0，詳見 `usb/LICENSE`）。
+- 本專案採用 **GNU General Public License v3.0 (GPL-3.0)** 授權，詳見根目錄 [LICENSE](LICENSE)。
+- `usb/` 目錄下之 USB CDC 軟核改編自 [davidthings/tinyfpga_bx_usbserial](https://github.com/davidthings/tinyfpga_bx_usbserial)（Apache License 2.0，與 GPL-3.0 相容，原授權與聲明保留於 [usb/LICENSE](usb/LICENSE)）。
