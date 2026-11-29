@@ -1,0 +1,45 @@
+###############################################################################
+# TinyFPGA BX Pin Constraints (.pcf)
+# Board: Lattice iCE40LP8K-CM81
+###############################################################################
+
+# 16 MHz onboard MEMS oscillator
+set_io -nowarn CLK   B2
+
+# Onboard Boot / User LED (active high)
+set_io -nowarn LED   B3
+
+# Native USB pins (connected directly to FPGA)
+set_io -nowarn USBP  B4
+set_io -nowarn USBN  A4
+set_io -nowarn USBPU A3
+
+# Optional hardware UART TX output (3.3V TTL, 115200 8N1)
+set_io -nowarn PIN_1 A2
+
+# Remaining left-side GPIOs
+set_io -nowarn PIN_2  A1
+set_io -nowarn PIN_3  B1
+set_io -nowarn PIN_4  C2
+set_io -nowarn PIN_5  C1
+set_io -nowarn PIN_6  D2
+set_io -nowarn PIN_7  D1
+set_io -nowarn PIN_8  E2
+set_io -nowarn PIN_9  E1
+set_io -nowarn PIN_10 G2
+set_io -nowarn PIN_11 H1
+set_io -nowarn PIN_12 J1
+set_io -nowarn PIN_13 H2
+
+# Right-side GPIOs
+set_io -nowarn PIN_14 H9
+set_io -nowarn PIN_15 D9
+set_io -nowarn PIN_16 D8
+set_io -nowarn PIN_17 C9
+set_io -nowarn PIN_18 A9
+set_io -nowarn PIN_19 B8
+set_io -nowarn PIN_20 A8
+set_io -nowarn PIN_21 B7
+set_io -nowarn PIN_22 A7
+set_io -nowarn PIN_23 B6
+set_io -nowarn PIN_24 A6

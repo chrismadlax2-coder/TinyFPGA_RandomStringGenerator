@@ -1,0 +1,3 @@
+apio>=1.6.0
+tinyprog>=1.0.21
+pyserial>=3.5
